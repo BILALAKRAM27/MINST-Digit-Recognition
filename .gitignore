@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / Editor junk
+.DS_Store
+
+# Run artifacts
+results/
+models/
+
+# Logs
+*.log
+
