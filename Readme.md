@@ -87,9 +87,6 @@ See `requirement.txt` for the full list.
 - Import errors around `tensorflow.keras.preprocessing` or `ImageDataGenerator`: This repo uses Keras 3 augmentation layers (no `ImageDataGenerator` required).
 - Blank predictions on draw: Ensure you draw with enough white pixels; the app guards against empty canvas.
 
-## 📄 License
-MIT
-
 # MNIST Digit Recognition Project
 
 A comprehensive machine learning project implementing both traditional and deep learning approaches for handwritten digit classification using the MNIST dataset.
@@ -153,7 +150,7 @@ MNIST-Digit-Recognition/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/MNIST-Digit-Recognition.git
+git clone https://github.com/BILALAKRAM27/MNIST-Digit-Recognition.git
 cd MNIST-Digit-Recognition
 ```
 
@@ -328,9 +325,6 @@ See `requirements.txt` for complete dependency list.
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -341,9 +335,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Your Name** - your.email@example.com
-
-Project Link: [https://github.com/yourusername/MNIST-Digit-Recognition](https://github.com/yourusername/MNIST-Digit-Recognition)
+**Your Name** - 190204ba@gmail.com
 
 ---
 
